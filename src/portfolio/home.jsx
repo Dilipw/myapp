@@ -1,3 +1,4 @@
+//its-nocheck
 import React, { useState, useEffect } from 'react';
 import { Mail, Phone, Linkedin, Globe, MapPin, Code, Database, Server, Award, Briefcase, GraduationCap, ChevronDown, ExternalLink, Github, Menu, X, Sun, Moon, ArrowRight, CheckCircle2, TrendingUp, Users, Zap } from 'lucide-react';
 import profileImg from '../assets/image/photo.png'
