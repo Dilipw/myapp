@@ -874,7 +874,7 @@ export default function Portfolio() {
                         </a>
 
                         <a
-                            href="https://dilipw.netlify.app/"
+                            href="https://dilipdeveloper.in/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className={`p-5 sm:p-6 rounded-xl ${darkMode ? 'bg-gray-900/50 hover:bg-gray-900' : 'bg-white hover:bg-gray-50'} backdrop-blur-sm border ${darkMode ? 'border-gray-800' : 'border-gray-200'} shadow-lg hover:shadow-xl transition-all hover:scale-105`}
